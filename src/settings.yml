@@ -59,7 +59,7 @@ custom_fields:
   default: true
 - keyname: line_filter
   field_type: string
-  name: Filter Specific Lines (optional)
+  name: Filter Specific Lines
   description: Comma-separated lines to keep (e.g. U1, 5B, 13A, S2). Blank shows all.
   default: ''
   optional: true
